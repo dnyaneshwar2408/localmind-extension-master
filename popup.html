@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalMind Settings</title>
+    <link href="styles/style.css" rel="stylesheet">
+</head>
+<body class="lm-popup-body">
+
+    <div class="lm-popup-header">
+        <img src="icons/icon48.svg" alt="LocalMind Logo" class="lm-logo">
+        <h1>LocalMind Settings</h1>
+    </div>
+
+    <div class="lm-popup-content">
+        <label for="ruleInput">Your B2B Analysis Rule</label>
+        <p class="lm-popup-description">
+            Set the custom rule for the "Analyze" feature. For example: "All communication must be professional, brief, and mention our company values."
+        </p>
+        <textarea id="ruleInput" rows="6" placeholder="Enter your company rule here..."></textarea>
+        <button id="saveRuleBtn" class="lm-popup-button">
+            Save Rule
+        </button>
+        <div id="statusMessage" class="lm-status-message"></div>
+    </div>
+    
+    <script src="scripts/ai_logic.js"></script>
+    <script src="scripts/popup.js"></script>
+</body>
+</html>
